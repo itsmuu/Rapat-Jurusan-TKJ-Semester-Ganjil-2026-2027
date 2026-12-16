@@ -450,8 +450,9 @@ export function buildMeetingPptx(): PptxGenJS {
 
       const bodyRows: PptxGenJS.TableRow[] = chunk.map((s, idx) => {
         const fill = idx % 2 === 1 ? COLORS.rowAltBg : COLORS.white;
+        const rowNumber = chunkIdx * maxRowsPerSlide + idx + 1;
         return [
-          { text: s.noSource || '—', options: { fill: { color: fill }, align: 'center' as const, color: COLORS.muted } },
+          { text: String(rowNumber), options: { fill: { color: fill }, align: 'center' as const, color: COLORS.muted } },
           { text: s.nama, options: { bold: true, fill: { color: fill }, color: COLORS.ink } },
           { text: s.kelas, options: { fill: { color: fill }, color: COLORS.muted } },
           { text: s.poin || '—', options: { fill: { color: fill }, color: getPoinColor(s), bold: s.poin !== '', align: 'right' as const } },

@@ -77,8 +77,8 @@ export function SlideClassTable({
       'JUMLAH MAPEL',
     ];
 
-    const rows = students.map((s) => [
-      s.noSource,
+    const rows = students.map((s, idx) => [
+      String(idx + 1),
       s.nama,
       s.kelas,
       s.poin,
@@ -272,7 +272,9 @@ export function SlideClassTable({
                 </td>
               </tr>
             ) : (
-              filteredStudents.map((student, idx) => (
+              filteredStudents.map((student, idx) => {
+                const classRowNumber = students.findIndex((s) => s.id === student.id) + 1;
+                return (
                 <tr
                   key={student.id}
                   className={`transition-colors hover:bg-blue-50/40 ${
@@ -280,7 +282,7 @@ export function SlideClassTable({
                   }`}
                 >
                   <td className="font-mono-tabular px-2.5 py-2 text-center text-stone-500">
-                    {student.noSource || <span className="text-stone-300">—</span>}
+                    {classRowNumber}
                   </td>
                   <td className="px-3 py-2 font-medium text-stone-900">{student.nama}</td>
                   <td className="px-2.5 py-2 whitespace-nowrap text-stone-600">{student.kelas}</td>
@@ -299,7 +301,8 @@ export function SlideClassTable({
                     {student.jumlahMapel || <span className="font-normal text-stone-300">—</span>}
                   </td>
                 </tr>
-              ))
+                );
+              })
             )}
           </tbody>
         </table>
