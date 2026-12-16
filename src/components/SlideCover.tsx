@@ -9,19 +9,19 @@ const LEVELS: { level: GradeLevel; title: string; source: string; semesters: str
   {
     level: 'X',
     title: 'Tingkat X TKJ',
-    source: 'Data_Ketuntasan_kelas_x_f3bed9f4.pdf',
+    source: 'Data_Ketuntasan_kelas_x_878cfbe4.pdf',
     semesters: 'Semester 1',
   },
   {
     level: 'XI',
     title: 'Tingkat XI TKJ',
-    source: 'Data_Ketuntasan_kelas_XI_1b1f6513.pdf',
+    source: 'Data_Ketuntasan_kelas_XI_c30ab950.pdf',
     semesters: 'Semester 1 – 3',
   },
   {
     level: 'XII',
     title: 'Tingkat XII TKJ',
-    source: 'Data_Ketuntasan_dan_Poin_Kelas_XII_8909ce05.pdf',
+    source: 'Data_Ketuntasan_dan_Poin_Kelas_XII_62c6f18c.pdf',
     semesters: 'Semester 1 – 5',
   },
 ];

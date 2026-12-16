@@ -112,9 +112,9 @@ export const ALL_STUDENTS: StudentRecord[] = [
     'ARIF DARMAWAN',
     'X TKJ4',
     '>1000',
-    'Kehadiran · Sudah menyerahkan surat pindah',
-    { s1: 'Selain Bahasa Inggris dan Sejarah' },
-    ''
+    '-Kehadiran · -Sudah menyerahkan surat pindah',
+    { s1: 'PAI, Ppancasila, BINDO, PJOK, MATK, STEA, INFORMATIKA, PIPAS,DDTJKT, KKA' },
+    '10'
   ),
 
   // ==========================================
@@ -197,12 +197,12 @@ export const ALL_STUDENTS: StudentRecord[] = [
   makeRecord('xii2-2', 'XII', '2', 'BISMI ORIZA', 'XII TKJ2', '', '', { s4: 'ASJ', s5: 'ASJ, MTK Wajib' }, '3'),
   makeRecord('xii2-3', 'XII', '3', 'CANTIKA PUTRI AYU', 'XII TKJ2', '75', '', { s4: 'ASJ', s5: 'ASJ, MTK Wajib' }, '3'),
   makeRecord('xii2-4', 'XII', '4', 'ELIMA ERTATI PASARIBU', 'XII TKJ2', '', '', { s5: 'ASJ' }, '1'),
-  makeRecord('xii2-5', 'XII', '5', 'Fadhilah Anindita', 'XII TKJ2', '125', '', { s5: 'ASJ, MTK Wajib' }, '2'),
-  makeRecord('xii2-6', 'XII', '6', 'GAVIN DIHYAN SAPUTRA', 'XII TKJ2', '500', '', { s4: 'ASJ', s5: 'ASJ' }, '1'),
+  makeRecord('xii2-5', 'XII', '5', 'Fadhilah Anindita', 'XII TKJ2', '125', '', { s5: 'MTK Wajib' }, '2'),
+  makeRecord('xii2-6', 'XII', '6', 'GAVIN DIHYAN SAPUTRA', 'XII TKJ2', '500', '', { s5: 'ASJ' }, '1'),
   makeRecord('xii2-7', 'XII', '7', 'MEYLISA CAHYANI PUTRI', 'XII TKJ2', '', '', { s5: 'TLJ' }, '1'),
   makeRecord('xii2-8', 'XII', '8', 'SALSABILLAH RAMADHANI', 'XII TKJ2', '', '', { s5: 'MTK Wajib,' }, '1'),
   makeRecord('xii2-9', 'XII', '9', 'SELLY CAHAYA PUTRI', 'XII TKJ2', '', '', { s5: 'ASJ' }, '1'),
-  makeRecord('xii2-10', 'XII', '10', 'WELDONE PRATAMA SIAHAAN', 'XII TKJ2', '175', '', { s5: 'ASJ, B. Indonesia, TLJ' }, '3'),
+  makeRecord('xii2-10', 'XII', '10', 'WELDONE PRATAMA SIAHAAN', 'XII TKJ2', '175', '', { s5: 'ASJ, B. Indonesia' }, '3'),
   makeRecord('xii2-11', 'XII', '11', 'WENDY MEISYA AINUL MARDIYAH', 'XII TKJ2', '60', '', { s5: 'ASJ, TLJ,' }, '2'),
 
   // XII TKJ3 (12 Siswa)
@@ -210,7 +210,7 @@ export const ALL_STUDENTS: StudentRecord[] = [
   makeRecord('xii3-2', 'XII', '2', 'MANGGALA FADHIL ELIYANTA', 'XII TKJ3', '', '', { s5: 'ASJ' }, '1'),
   makeRecord('xii3-3', 'XII', '3', 'MUHAMMAD AGHITYA', 'XII TKJ3', '325', '', { s4: 'ASJ', s5: 'ASJ, AIJ' }, '3'),
   makeRecord('xii3-4', 'XII', '4', 'MUHAMMAD FAUZAN ALKHAIRI', 'XII TKJ3', '', '', { s5: 'ASJ' }, '1'),
-  makeRecord('xii3-5', 'XII', '5', 'MUHAMMAD ROFIQ AZIZI', 'XII TKJ3', '1150', '', { s3: 'ASJ', s4: 'ASJ', s5: 'ASJ, AIJ, TLK' }, '5'),
+  makeRecord('xii3-5', 'XII', '5', 'MUHAMMAD ROFIQ AZIZI', 'XII TKJ3', '1150', '', { s3: 'ASJ', s4: 'ASJ', s5: 'ASJ, AIJ, TLJ' }, '5'),
   makeRecord('xii3-6', 'XII', '6', 'NABILA', 'XII TKJ3', '325', '', { s4: 'ASJ', s5: 'ASJ, MTK Wajib' }, '3'),
   makeRecord('xii3-7', 'XII', '7', 'NAYLA CAHAYA PUTRI', 'XII TKJ3', '', '', { s5: 'ASJ' }, '1'),
   makeRecord('xii3-8', 'XII', '8', 'NICKY BRYAN BAKKARA', 'XII TKJ3', '175', '', { s4: 'ASJ', s5: 'ASJ' }, '2'),
@@ -224,70 +224,70 @@ export const CLASS_GROUPS: ClassGroup[] = [
   {
     kelas: 'X TKJ1',
     tingkat: 'X',
-    sourceFile: 'Data_Ketuntasan_kelas_x_f3bed9f4.pdf',
+    sourceFile: 'Data_Ketuntasan_kelas_x_878cfbe4.pdf',
     activeSemesters: ['semester1'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'X TKJ1'),
   },
   {
     kelas: 'X TKJ2',
     tingkat: 'X',
-    sourceFile: 'Data_Ketuntasan_kelas_x_f3bed9f4.pdf',
+    sourceFile: 'Data_Ketuntasan_kelas_x_878cfbe4.pdf',
     activeSemesters: ['semester1'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'X TKJ2'),
   },
   {
     kelas: 'X TKJ3',
     tingkat: 'X',
-    sourceFile: 'Data_Ketuntasan_kelas_x_f3bed9f4.pdf',
+    sourceFile: 'Data_Ketuntasan_kelas_x_878cfbe4.pdf',
     activeSemesters: ['semester1'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'X TKJ3'),
   },
   {
     kelas: 'X TKJ4',
     tingkat: 'X',
-    sourceFile: 'Data_Ketuntasan_kelas_x_f3bed9f4.pdf',
+    sourceFile: 'Data_Ketuntasan_kelas_x_878cfbe4.pdf',
     activeSemesters: ['semester1'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'X TKJ4'),
   },
   {
     kelas: 'XI TKJ1',
     tingkat: 'XI',
-    sourceFile: 'Data_Ketuntasan_kelas_XI_1b1f6513.pdf',
+    sourceFile: 'Data_Ketuntasan_kelas_XI_c30ab950.pdf',
     activeSemesters: ['semester1', 'semester2', 'semester3'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'XI TKJ1'),
   },
   {
     kelas: 'XI TKJ2',
     tingkat: 'XI',
-    sourceFile: 'Data_Ketuntasan_kelas_XI_1b1f6513.pdf',
+    sourceFile: 'Data_Ketuntasan_kelas_XI_c30ab950.pdf',
     activeSemesters: ['semester1', 'semester2', 'semester3'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'XI TKJ2'),
   },
   {
     kelas: 'XI TKJ3',
     tingkat: 'XI',
-    sourceFile: 'Data_Ketuntasan_kelas_XI_1b1f6513.pdf',
+    sourceFile: 'Data_Ketuntasan_kelas_XI_c30ab950.pdf',
     activeSemesters: ['semester1', 'semester2', 'semester3'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'XI TKJ3'),
   },
   {
     kelas: 'XI TKJ4',
     tingkat: 'XI',
-    sourceFile: 'Data_Ketuntasan_kelas_XI_1b1f6513.pdf',
+    sourceFile: 'Data_Ketuntasan_kelas_XI_c30ab950.pdf',
     activeSemesters: ['semester1', 'semester2', 'semester3'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'XI TKJ4'),
   },
   {
     kelas: 'XII TKJ2',
     tingkat: 'XII',
-    sourceFile: 'Data_Ketuntasan_dan_Poin_Kelas_XII_8909ce05.pdf',
+    sourceFile: 'Data_Ketuntasan_dan_Poin_Kelas_XII_62c6f18c.pdf',
     activeSemesters: ['semester1', 'semester2', 'semester3', 'semester4', 'semester5'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'XII TKJ2'),
   },
   {
     kelas: 'XII TKJ3',
     tingkat: 'XII',
-    sourceFile: 'Data_Ketuntasan_dan_Poin_Kelas_XII_8909ce05.pdf',
+    sourceFile: 'Data_Ketuntasan_dan_Poin_Kelas_XII_62c6f18c.pdf',
     activeSemesters: ['semester1', 'semester2', 'semester3', 'semester4', 'semester5'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'XII TKJ3'),
   },
@@ -353,10 +353,12 @@ export function computeSubjectFrequencies(students: StudentRecord[]): { subject:
       return 'MTK Lanjut';
     }
     if (upper === 'MTK WAJIB') return 'MTK Wajib';
+    if (upper === 'MATK') return 'Matematika';
     if (upper === 'INFORMATIKA') return 'Informatika';
-    if (upper === 'B. INDONESIA' || upper === 'BAHASA INDONESIA' || upper === 'BAHASA INDO') {
+    if (upper === 'B. INDONESIA' || upper === 'BAHASA INDONESIA' || upper === 'BAHASA INDO' || upper === 'BINDO') {
       return 'Bahasa Indonesia';
     }
+    if (upper === 'PPANCASILA') return 'Pendidikan Pancasila';
     if (upper === 'SEJARAH') return 'Sejarah';
     if (upper === 'JEPANG') return 'Bahasa Jepang';
     if (upper === 'TWA' || upper === 'TWAN') return 'TWA / TWAN';
@@ -370,6 +372,9 @@ export function computeSubjectFrequencies(students: StudentRecord[]): { subject:
     if (upper === 'PIPAS') return 'PIPAS';
     if (upper === 'IPAS') return 'IPAS';
     if (upper === 'DDTJKT') return 'DDTJKT';
+    if (upper === 'PAI') return 'PAI';
+    if (upper === 'PJOK') return 'PJOK';
+    if (upper === 'STEA') return 'STEA';
     return cleaned;
   };
 

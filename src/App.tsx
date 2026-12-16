@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import {
   ChevronLeft,
   ChevronRight,
+  FileDown,
   Maximize2,
   Minimize2,
   PanelLeftClose,
@@ -15,12 +16,24 @@ import { SlideOverviewGrid } from './components/SlideOverviewGrid';
 import { SlidePriority } from './components/SlidePriority';
 import { SlideRekap } from './components/SlideRekap';
 import { SLIDES } from './data/meetingData';
+import { downloadMeetingPptx } from './utils/exportPptx';
 
 export default function App() {
   const [currentSlideIdx, setCurrentSlideIdx] = useState(0);
   const [isGridOpen, setIsGridOpen] = useState(false);
   const [isPresenting, setIsPresenting] = useState(false);
   const [isSidebarOpen, setIsSidebarOpen] = useState(true);
+  const [isExportingPptx, setIsExportingPptx] = useState(false);
+
+  const handleExportPptx = useCallback(async () => {
+    if (isExportingPptx) return;
+    setIsExportingPptx(true);
+    try {
+      await downloadMeetingPptx();
+    } finally {
+      setIsExportingPptx(false);
+    }
+  }, [isExportingPptx]);
 
   const totalSlides = SLIDES.length;
   const activeSlide = SLIDES[currentSlideIdx];
@@ -314,6 +327,16 @@ export default function App() {
             </div>
 
             <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={handleExportPptx}
+                disabled={isExportingPptx}
+                className="inline-flex h-8 items-center gap-1.5 border border-blue-900/25 bg-blue-50/70 px-3 text-xs font-semibold whitespace-nowrap text-blue-950 hover:bg-blue-100/70 disabled:cursor-wait disabled:opacity-60"
+              >
+                <FileDown className="h-3.5 w-3.5" aria-hidden="true" />
+                {isExportingPptx ? 'Menyiapkan PPTX...' : 'Unduh PPTX'}
+              </button>
+
               <button
                 type="button"
                 onClick={() => window.print()}
