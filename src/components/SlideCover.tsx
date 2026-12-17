@@ -21,7 +21,7 @@ const LEVELS: { level: GradeLevel; title: string; source: string; semesters: str
   {
     level: 'XII',
     title: 'Tingkat XII TKJ',
-    source: 'Data_Ketuntasan_dan_Poin_Kelas_XII_62c6f18c.pdf',
+    source: 'Update_Data_Ketuntasan_XII_TKJ_806ed37f.pdf',
     semesters: 'Semester 1 – 5',
   },
 ];

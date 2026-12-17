@@ -1,9 +1,9 @@
 import { ALL_STUDENTS, computeSubjectFrequencies, GradeLevel } from '../data/meetingData';
 
-const GRADE_LEVELS: { level: GradeLevel; title: string; subtitle: string }[] = [
-  { level: 'X', title: 'Tingkat X TKJ', subtitle: '24 siswa tercatat (Semester 1)' },
-  { level: 'XI', title: 'Tingkat XI TKJ', subtitle: '61 siswa tercatat (Semester 1 – 3)' },
-  { level: 'XII', title: 'Tingkat XII TKJ', subtitle: '23 siswa tercatat (Semester 1 – 5)' },
+const GRADE_LEVELS: { level: GradeLevel; title: string; semesterRange: string }[] = [
+  { level: 'X', title: 'Tingkat X TKJ', semesterRange: 'Semester 1' },
+  { level: 'XI', title: 'Tingkat XI TKJ', semesterRange: 'Semester 1 – 3' },
+  { level: 'XII', title: 'Tingkat XII TKJ', semesterRange: 'Semester 1 – 5' },
 ];
 
 export function SlideRekap() {
@@ -35,7 +35,9 @@ export function SlideRekap() {
             <div key={lvl.level} className="flex flex-col border border-stone-200 bg-white">
               <div className="border-b border-stone-200 bg-stone-50 px-4 py-3">
                 <h3 className="text-sm font-semibold text-stone-900">{lvl.title}</h3>
-                <p className="mt-0.5 text-xs text-stone-500">{lvl.subtitle}</p>
+                <p className="mt-0.5 text-xs text-stone-500">
+                  {levelStudents.length} siswa tercatat ({lvl.semesterRange})
+                </p>
               </div>
               <div className="divide-y divide-stone-100 p-4">
                 {freqs.map((item) => {
@@ -70,7 +72,7 @@ export function SlideRekap() {
             10 Mata Pelajaran Remedial Terbanyak Lintas Tingkat (X, XI, XII)
           </h3>
           <span className="text-xs text-stone-500">
-            Dihitung dari seluruh 108 catatan siswa · Data lengkap tetap tersaji pada masing-masing slide kelas
+            Dihitung dari seluruh {ALL_STUDENTS.length} catatan siswa · Data lengkap tetap tersaji pada masing-masing slide kelas
           </span>
         </div>
 

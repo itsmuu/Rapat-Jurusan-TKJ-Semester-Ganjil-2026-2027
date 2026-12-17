@@ -190,7 +190,7 @@ export const ALL_STUDENTS: StudentRecord[] = [
   makeRecord('xi4-15', 'XI', '', 'Alif Khairul Azzam', 'XI TKJ4', '', '', { s3: 'MTK WAJIB' }, '1'),
 
   // ==========================================
-  // KELAS XII TKJ (23 Siswa - Sumber: Data_Ketuntasan_dan_Poin_Kelas_XII)
+  // KELAS XII TKJ (21 Siswa - Sumber: Update_Data_Ketuntasan_XII_TKJ)
   // ==========================================
   // XII TKJ2 (11 Siswa)
   makeRecord('xii2-1', 'XII', '1', 'ANDRA ADITYA', 'XII TKJ2', '', '', { s5: 'MTK Wajib,' }, '1'),
@@ -205,19 +205,17 @@ export const ALL_STUDENTS: StudentRecord[] = [
   makeRecord('xii2-10', 'XII', '10', 'WELDONE PRATAMA SIAHAAN', 'XII TKJ2', '175', '', { s5: 'ASJ, B. Indonesia' }, '3'),
   makeRecord('xii2-11', 'XII', '11', 'WENDY MEISYA AINUL MARDIYAH', 'XII TKJ2', '60', '', { s5: 'ASJ, TLJ,' }, '2'),
 
-  // XII TKJ3 (12 Siswa)
+  // XII TKJ3 (10 Siswa)
   makeRecord('xii3-1', 'XII', '1', 'Karina aura maharani', 'XII TKJ3', '525', '', { s4: 'ASJ', s5: 'ASJ, AIJ' }, '3'),
-  makeRecord('xii3-2', 'XII', '2', 'MANGGALA FADHIL ELIYANTA', 'XII TKJ3', '', '', { s5: 'ASJ' }, '1'),
-  makeRecord('xii3-3', 'XII', '3', 'MUHAMMAD AGHITYA', 'XII TKJ3', '325', '', { s4: 'ASJ', s5: 'ASJ, AIJ' }, '3'),
-  makeRecord('xii3-4', 'XII', '4', 'MUHAMMAD FAUZAN ALKHAIRI', 'XII TKJ3', '', '', { s5: 'ASJ' }, '1'),
-  makeRecord('xii3-5', 'XII', '5', 'MUHAMMAD ROFIQ AZIZI', 'XII TKJ3', '1150', '', { s3: 'ASJ', s4: 'ASJ', s5: 'ASJ, AIJ, TLJ' }, '5'),
-  makeRecord('xii3-6', 'XII', '6', 'NABILA', 'XII TKJ3', '325', '', { s4: 'ASJ', s5: 'ASJ, MTK Wajib' }, '3'),
-  makeRecord('xii3-7', 'XII', '7', 'NAYLA CAHAYA PUTRI', 'XII TKJ3', '', '', { s5: 'ASJ' }, '1'),
-  makeRecord('xii3-8', 'XII', '8', 'NICKY BRYAN BAKKARA', 'XII TKJ3', '175', '', { s4: 'ASJ', s5: 'ASJ' }, '2'),
-  makeRecord('xii3-9', 'XII', '9', 'RATU AULIA KARAENG NGANANG', 'XII TKJ3', '', '', { s5: 'ASJ, MTK Wajib, AIJ, TLJ' }, '4'),
-  makeRecord('xii3-10', 'XII', '10', 'SHEVARIANO ALFIANSYAH', 'XII TKJ3', '175', '', { s4: 'ASJ', s5: 'ASJ, AIJ, TLJ' }, '4'),
-  makeRecord('xii3-11', 'XII', '11', 'TIARA NUR ANNISA', 'XII TKJ3', '25', '', { s5: 'ASJ, AIJ' }, '2'),
-  makeRecord('xii3-12', 'XII', '12', 'TIARLITA OLIVIA PANDIANGAN', 'XII TKJ3', '', '', { s5: 'ASJ, MTK Wajib' }, '2'),
+  makeRecord('xii3-2', 'XII', '2', 'MUHAMMAD AGHITYA', 'XII TKJ3', '325', '', { s4: 'ASJ', s5: 'ASJ, AIJ' }, '3'),
+  makeRecord('xii3-3', 'XII', '3', 'MUHAMMAD ROFIQ AZIZI', 'XII TKJ3', '1150', '', { s3: 'ASJ', s4: 'ASJ', s5: 'ASJ, AIJ, TLJ' }, '5'),
+  makeRecord('xii3-4', 'XII', '4', 'NABILA', 'XII TKJ3', '325', '', { s4: 'ASJ', s5: 'ASJ, MTK Wajib' }, '3'),
+  makeRecord('xii3-5', 'XII', '5', 'NAYLA CAHAYA PUTRI', 'XII TKJ3', '', '', { s5: 'ASJ' }, '1'),
+  makeRecord('xii3-6', 'XII', '6', 'NICKY BRYAN BAKKARA', 'XII TKJ3', '175', '', { s4: 'ASJ', s5: 'ASJ' }, '2'),
+  makeRecord('xii3-7', 'XII', '7', 'RATU AULIA KARAENG NGANANG', 'XII TKJ3', '', '', { s5: 'ASJ, MTK Wajib, AIJ, TLJ' }, '4'),
+  makeRecord('xii3-8', 'XII', '8', 'SHEVARIANO ALFIANSYAH', 'XII TKJ3', '175', '', { s4: 'ASJ', s5: 'ASJ, AIJ, TLJ' }, '4'),
+  makeRecord('xii3-9', 'XII', '9', 'TIARA NUR ANNISA', 'XII TKJ3', '25', '', { s5: 'ASJ, AIJ' }, '2'),
+  makeRecord('xii3-10', 'XII', '10', 'TIARLITA OLIVIA PANDIANGAN', 'XII TKJ3', '', '', { s5: 'ASJ, MTK Wajib' }, '2'),
 ];
 
 export const CLASS_GROUPS: ClassGroup[] = [
@@ -280,14 +278,14 @@ export const CLASS_GROUPS: ClassGroup[] = [
   {
     kelas: 'XII TKJ2',
     tingkat: 'XII',
-    sourceFile: 'Data_Ketuntasan_dan_Poin_Kelas_XII_62c6f18c.pdf',
+    sourceFile: 'Update_Data_Ketuntasan_XII_TKJ_806ed37f.pdf',
     activeSemesters: ['semester1', 'semester2', 'semester3', 'semester4', 'semester5'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'XII TKJ2'),
   },
   {
     kelas: 'XII TKJ3',
     tingkat: 'XII',
-    sourceFile: 'Data_Ketuntasan_dan_Poin_Kelas_XII_62c6f18c.pdf',
+    sourceFile: 'Update_Data_Ketuntasan_XII_TKJ_806ed37f.pdf',
     activeSemesters: ['semester1', 'semester2', 'semester3', 'semester4', 'semester5'],
     students: ALL_STUDENTS.filter((s) => s.kelas === 'XII TKJ3'),
   },
